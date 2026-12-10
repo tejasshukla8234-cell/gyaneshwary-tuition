@@ -1,0 +1,2474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gyaneshwary Guidance Tuition Point | A Curiosity To Create Genius</title>
+  <style>
+    :root {
+      --navy: #071739;
+      --navy-light: #0f2554;
+      --gold: #facc15;
+      --gold-dark: #eab308;
+      --orange: #ea580c;
+      --bg-light: #f8fafc;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Top Live Announcement & Countdown Ticker */
+    .top-ticker {
+      background: #030b1c;
+      color: #fde68a;
+      padding: 7px 16px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(250, 204, 21, 0.3);
+    }
+
+    .countdown-pill {
+      background: var(--orange);
+      color: #fff;
+      padding: 2px 10px;
+      border-radius: 14px;
+      font-family: monospace;
+      font-size: 0.88rem;
+    }
+
+    /* Navbar */
+    header {
+      background: rgba(7, 23, 57, 0.97);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid var(--orange);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo-wrap {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-text h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.4px;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.66rem;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      margin-left: 14px;
+      text-decoration: none;
+      color: #e2e8f0;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .nav-btn {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 800;
+    }
+
+    /* Hero Section with Interactive Canvas Particles */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at top right, #1b3d85 0%, var(--navy) 75%);
+      color: var(--white);
+      padding: 54px 20px 64px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    #heroParticles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .floating-symbol {
+      position: absolute;
+      color: rgba(250, 204, 21, 0.14);
+      font-weight: 900;
+      font-size: 2rem;
+      user-select: none;
+      animation: floatUpDown 6s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    @keyframes floatUpDown {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-16px) rotate(8deg); }
+    }
+
+    .hero-emblem {
+      width: 170px;
+      height: 170px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      box-shadow: 0 0 38px rgba(250, 204, 21, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
+      transition: transform 0.4s;
+    }
+
+    .hero-emblem:hover {
+      transform: scale(1.07) rotate(4deg);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 6px 18px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 2.45rem;
+      max-width: 860px;
+      margin: 0 auto 8px;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero .tagline {
+      font-size: 1.22rem;
+      color: var(--gold);
+      font-style: italic;
+      font-weight: 700;
+      min-height: 30px;
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero p {
+      font-size: 1.03rem;
+      max-width: 730px;
+      margin: 0 auto 26px;
+      color: #cbd5e1;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 4px 16px rgba(250, 204, 21, 0.35);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s;
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Animated Stats Strip */
+    .stats-strip {
+      background: linear-gradient(90deg, #c2410c, var(--orange), #c2410c);
+      color: var(--white);
+      padding: 20px;
+      border-top: 3px solid var(--gold);
+      border-bottom: 3px solid var(--navy);
+    }
+
+    .stats-grid {
+      max-width: 1180px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      text-align: center;
+    }
+
+    .stat-item h3 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1.1;
+    }
+
+    .stat-item p {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-top: 4px;
+    }
+
+    /* Curiosity Fact Banner */
+    .curiosity-bar {
+      background: #fefce8;
+      border-bottom: 2px solid var(--gold);
+      padding: 16px 20px;
+    }
+
+    .curiosity-inner {
+      max-width: 1180px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .curiosity-text {
+      font-size: 0.96rem;
+      color: var(--navy);
+      font-weight: 600;
+      flex: 1;
+    }
+
+    .curiosity-badge {
+      background: var(--navy);
+      color: var(--gold);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .fact-btn {
+      background: var(--orange);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: transform 0.2s;
+    }
+
+    .fact-btn:hover {
+      transform: scale(1.04);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-title h2 {
+      font-size: 1.95rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .bg-light {
+      background: var(--bg-light);
+    }
+
+    /* Clickable Photo Avatar Frame */
+    .avatar-circle {
+      position: relative;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      overflow: hidden;
+      cursor: pointer;
+      background: linear-gradient(135deg, #1e3a8a, #071739);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+      transition: transform 0.2s;
+    }
+
+    .avatar-circle:hover {
+      transform: scale(1.05);
+    }
+
+    .avatar-circle canvas {
+      width: 100%;
+      height: 100%;
+      display: none;
+    }
+
+    .avatar-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4px;
+    }
+
+    .avatar-initials {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: 1px;
+      line-height: 1.1;
+    }
+
+    .avatar-add-hint {
+      color: #cbd5e1;
+      font-size: 0.62rem;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    /* Mentors Section */
+    .mentors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .mentor-card {
+      background: linear-gradient(180deg, #fefce8 0%, #ffffff 100%);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(7, 23, 57, 0.08);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .mentor-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px rgba(7, 23, 57, 0.14);
+    }
+
+    .mentor-photo {
+      width: 132px;
+      height: 132px;
+      border: 4px solid var(--orange);
+    }
+
+    .mentor-badge {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin: 12px 0 8px;
+    }
+
+    .mentor-card h3 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .mentor-qual {
+      font-size: 0.92rem;
+      color: #334155;
+      font-weight: 600;
+      line-height: 1.5;
+      min-height: 64px;
+    }
+
+    .mentor-exp {
+      font-size: 0.88rem;
+      color: var(--orange);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .wa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #16a34a;
+      color: var(--white);
+      padding: 10px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .wa-pill:hover {
+      background: #15803d;
+      transform: translateY(-2px);
+    }
+
+    /* Interactive Flip Concept Cards (8 Cards!) */
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 18px;
+    }
+
+    .flip-card {
+      background: transparent;
+      height: 190px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-front, .flip-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 6px 18px rgba(7, 23, 57, 0.08);
+    }
+
+    .flip-front {
+      background: var(--white);
+      border: 2px solid var(--navy);
+      border-top: 5px solid var(--orange);
+    }
+
+    .flip-front span.sub-tag {
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .flip-front h4 {
+      color: var(--navy);
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .flip-front small {
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    .flip-back {
+      background: var(--navy);
+      color: var(--white);
+      border: 2px solid var(--gold);
+      transform: rotateY(180deg);
+    }
+
+    .flip-back p {
+      font-size: 0.9rem;
+      color: #fef08a;
+      font-weight: 600;
+    }
+
+    /* Super-Loaded Student Lab Grid (6 Interactive Tools!) */
+    .interactive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .tool-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 16px;
+      padding: 24px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 10px 25px rgba(7, 23, 57, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tool-box h3 {
+      color: var(--gold);
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .tool-box p.sub {
+      color: #cbd5e1;
+      font-size: 0.88rem;
+      margin-bottom: 14px;
+    }
+
+    /* Quiz */
+    .quiz-q {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #fef08a;
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-opt {
+      background: var(--navy-light);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: var(--white);
+      padding: 9px 13px;
+      border-radius: 8px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .quiz-opt:hover {
+      background: #1e3a8a;
+    }
+
+    .quiz-opt.correct {
+      background: #16a34a !important;
+      border-color: #86efac;
+    }
+
+    .quiz-opt.wrong {
+      background: #dc2626 !important;
+      border-color: #fca5a5;
+    }
+
+    .quiz-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .next-q-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .next-q-btn:hover {
+      background: var(--gold-dark);
+    }
+
+    /* Slider Predictor */
+    .slider-group {
+      margin: 12px 0;
+    }
+
+    .slider-group label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 4px;
+      color: #fde68a;
+    }
+
+    .slider-group input[type="range"] {
+      width: 100%;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+
+    .prediction-result {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid var(--orange);
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .prediction-result .big-score {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    /* Practice Timer */
+    .timer-display {
+      font-size: 2.6rem;
+      font-weight: 900;
+      text-align: center;
+      color: var(--gold);
+      background: var(--navy-light);
+      border: 2px dashed rgba(250, 204, 21, 0.4);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 10px 0;
+      letter-spacing: 2px;
+    }
+
+    .timer-presets, .timer-controls {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .preset-btn {
+      background: rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 7px 12px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .preset-btn:hover, .preset-btn.active-preset {
+      background: var(--orange);
+      color: #fff;
+      border-color: var(--orange);
+    }
+
+    /* Speed Math Game */
+    .math-arena {
+      background: var(--navy-light);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid rgba(250, 204, 21, 0.3);
+    }
+
+    .math-problem {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: #fff;
+      margin: 8px 0;
+    }
+
+    .math-input {
+      width: 120px;
+      padding: 8px;
+      font-size: 1.2rem;
+      font-weight: 800;
+      text-align: center;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      background: #040d21;
+      color: var(--gold);
+    }
+
+    /* Scientific Calculator */
+    .calc-screen {
+      width: 100%;
+      background: #040d21;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 1.25rem;
+      font-family: monospace;
+      text-align: right;
+      margin-bottom: 10px;
+    }
+
+    .calc-keys {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .calc-keys button {
+      background: var(--navy-light);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 8px 4px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .calc-keys button:hover {
+      background: var(--orange);
+    }
+
+    .calc-keys button.eq-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    /* Daily Study Checklist */
+    .todo-input-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .todo-input-row input {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: var(--navy-light);
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    .todo-list {
+      list-style: none;
+      max-height: 155px;
+      overflow-y: auto;
+    }
+
+    .todo-list li {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 7px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .todo-list li.done span {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+
+    /* Features & Courses */
+    .features-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+
+    .feature-box {
+      background: var(--white);
+      border: 1px solid #e2e8f0;
+      border-left: 5px solid var(--orange);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .feature-box h3 {
+      color: var(--navy);
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .feature-list {
+      list-style: none;
+    }
+
+    .feature-list li {
+      padding: 9px 0;
+      border-bottom: 1px dashed #e2e8f0;
+      font-size: 0.96rem;
+      color: #1e293b;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+    }
+
+    .check-icon {
+      color: var(--orange);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .highlight-banner {
+      background: var(--navy);
+      color: var(--white);
+      padding: 18px 22px;
+      border-radius: 10px;
+      margin-top: 18px;
+      border-left: 4px solid var(--gold);
+      font-size: 0.95rem;
+    }
+
+    .highlight-banner strong {
+      color: var(--gold);
+    }
+
+    /* Toppers / Results Grid */
+    .results-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .results-section .section-title h2 {
+      color: var(--gold);
+    }
+
+    .results-section .section-title p {
+      color: #cbd5e1;
+    }
+
+    .photo-control-bar {
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px dashed var(--gold);
+      color: #fde68a;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .poster-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .filter-btn {
+      background: var(--navy-light);
+      color: #e2e8f0;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 7px 16px;
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .toppers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 18px;
+    }
+
+    .topper-card {
+      background: var(--navy-light);
+      border: 1px solid rgba(250, 204, 21, 0.25);
+      border-radius: 14px;
+      padding: 18px 12px;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .topper-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .topper-avatar-wrap {
+      position: relative;
+      width: 94px;
+      height: 94px;
+      margin: 0 auto 16px;
+    }
+
+    .topper-photo {
+      width: 94px;
+      height: 94px;
+      border: 3px solid var(--gold);
+      margin: 0;
+    }
+
+    .score-pill {
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--orange);
+      color: var(--white);
+      border: 2px solid var(--navy);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    .topper-card h4 {
+      font-size: 0.98rem;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .topper-meta {
+      font-size: 0.82rem;
+      color: #fde68a;
+      font-weight: 600;
+    }
+
+    .topper-board {
+      font-size: 0.76rem;
+      color: #94a3b8;
+      margin-top: 2px;
+      text-transform: uppercase;
+    }
+
+    .next-card {
+      background: linear-gradient(135deg, var(--orange), #c2410c);
+      border: 2px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .next-circle {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 3px solid var(--gold);
+      color: var(--gold);
+      font-size: 2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 820px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--navy);
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+
+    details[open] {
+      border-left-color: var(--orange);
+    }
+
+    summary {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    details p {
+      margin-top: 10px;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    /* Enquiry Form */
+    .enquiry-wrapper {
+      max-width: 620px;
+      margin: auto;
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      border: 2px solid var(--navy);
+      box-shadow: 0 10px 28px rgba(7, 23, 57, 0.08);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: #16a34a;
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: #15803d;
+    }
+
+    /* Footer */
+    footer {
+      background: #040d21;
+      color: #cbd5e1;
+      padding: 48px 20px 24px;
+      border-top: 3px solid var(--orange);
+    }
+
+    .footer-grid {
+      max-width: 1180px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    footer h3 {
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-size: 1.15rem;
+    }
+
+    footer p {
+      font-size: 0.94rem;
+      margin-bottom: 6px;
+    }
+
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #1e293b;
+      padding-top: 20px;
+      font-size: 0.88rem;
+      color: #94a3b8;
+    }
+
+    .credit-line {
+      margin-top: 8px;
+      font-size: 0.96rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Floating Buttons (Soft Music + WhatsApp) */
+    .music-float {
+      position: fixed;
+      bottom: 76px;
+      right: 20px;
+      background: var(--navy);
+      color: var(--gold);
+      border: 2px solid var(--orange);
+      padding: 10px 16px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+      z-index: 1000;
+    }
+
+    .contact-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: var(--white);
+      padding: 12px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 780px) {
+      .hero h1 { font-size: 1.85rem; }
+      nav a:not(.nav-btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ultra-Sharp Official Logo Symbol -->
+  <svg width="0" height="0" style="position:absolute;">
+    <defs>
+      <g id="gg-official-logo">
+        <circle cx="150" cy="150" r="142" fill="#071739" stroke="#ea580c" stroke-width="9"/>
+        <polygon points="150,24 166,76 196,36 194,86 236,56 218,104 266,88 234,128 282,126 242,152 58,152 18,126 66,128 34,88 82,104 64,56 106,86 104,36 134,76" fill="#facc15"/>
+        <path d="M92,152 A58,58 0 0,1 208,152 Z" fill="#ea580c"/>
+        <ellipse cx="150" cy="142" rx="11" ry="22" fill="#f9a8d4"/>
+        <ellipse cx="136" cy="145" rx="10" ry="19" transform="rotate(-24 136 145)" fill="#f472b6"/>
+        <ellipse cx="164" cy="145" rx="10" ry="19" transform="rotate(24 164 145)" fill="#f472b6"/>
+        <ellipse cx="123" cy="150" rx="9" ry="16" transform="rotate(-45 123 150)" fill="#fbcfe8"/>
+        <ellipse cx="177" cy="150" rx="9" ry="16" transform="rotate(45 177 150)" fill="#fbcfe8"/>
+        <g transform="translate(154,142) rotate(32)">
+          <circle cx="0" cy="0" r="9" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+          <rect x="-2.5" y="-42" width="5" height="36" rx="2" fill="#facc15" stroke="#854d0e" stroke-width="1"/>
+          <circle cx="0" cy="-42" r="4.5" fill="#ea580c"/>
+        </g>
+        <path d="M52,162 Q100,148 150,166 Q200,148 248,162 L240,174 Q196,160 150,176 Q104,160 60,174 Z" fill="#ffffff"/>
+        <path d="M62,174 Q104,162 150,178 Q196,162 238,174 L232,182 Q192,170 150,185 Q108,170 68,182 Z" fill="#e2e8f0"/>
+        <text x="150" y="206" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="15.5" letter-spacing="0.8">GYANESHWARY GUIDANCE</text>
+        <line x1="66" y1="213" x2="234" y2="213" stroke="#ffffff" stroke-width="1.2" opacity="0.85"/>
+        <text x="150" y="230" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="13.5" letter-spacing="1.2">TUITION POINT</text>
+        <text x="150" y="246" text-anchor="middle" fill="#facc15" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="9.2" letter-spacing="0.9">A CURIOSITY TO CREATE GENIUS</text>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Hidden Inputs for Poster Auto-Crop & Single Photo Upload -->
+  <input type="file" id="posterInput" accept="image/*" style="display:none;" onchange="handlePosterFile(this)" />
+  <input type="file" id="singlePhotoInput" accept="image/*" style="display:none;" onchange="handleSinglePhotoFile(this)" />
+
+  <!-- Top Live Exam Countdown Bar -->
+  <div class="top-ticker">
+    <span>🎓 Admissions Open for 2026–27 Batches (Classes 6 to 12 &amp; CUET / NSI)</span>
+    <span>⏳ Final Exam Countdown: <span class="countdown-pill" id="boardCountdown">Loading...</span></span>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo-wrap">
+          <svg viewBox="0 0 300 300" width="52" height="52">
+            <use href="#gg-official-logo"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h2>GYANESHWARY GUIDANCE</h2>
+          <span>TUITION POINT • A CURIOSITY TO CREATE GENIUS</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#mentors">Mentors</a>
+        <a href="#concepts">Concept Vault</a>
+        <a href="#interactive">Genius Lab</a>
+        <a href="#results">Toppers</a>
+        <a href="#enquiry" class="nav-btn">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <canvas id="heroParticles"></canvas>
+    <span class="floating-symbol" style="top:14%; left:8%;">E = mc²</span>
+    <span class="floating-symbol" style="top:22%; right:10%; animation-delay:1.5s;">∫ f(x)dx</span>
+    <span class="floating-symbol" style="bottom:18%; left:12%; animation-delay:2.5s;">H₂SO₄</span>
+    <span class="floating-symbol" style="bottom:15%; right:9%; animation-delay:3.2s;">sin²θ + cos²θ = 1</span>
+
+    <div class="hero-emblem">
+      <svg viewBox="0 0 300 300" width="170" height="170">
+        <use href="#gg-official-logo"/>
+      </svg>
+    </div>
+
+    <div class="badge">FOR CLASSES 6 TO 12 (CBSE, ICSE, ISC &amp; OTHER BOARDS)</div>
+    <h1>Gyaneshwary Guidance Tuition Point</h1>
+    <div class="tagline" id="typingTagline">(A Curiosity To Create Genius)</div>
+    <p>Dedicated academic mentorship in Kanpur for Classes 6th to 12th along with specialized entrance guidance for C.U.E.T. (U.G.) &amp; National Sugar Institute (Govt. of India).</p>
+    <div class="hero-buttons">
+      <a href="#enquiry" class="btn-primary">Book Free Demo Class</a>
+      <a href="#interactive" class="btn-secondary">Enter Interactive Genius Lab</a>
+    </div>
+  </section>
+
+  <!-- Animated Trust Stats Strip -->
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <h3><span class="count-num" data-target="10">10</span>+ Years</h3>
+        <p>Teaching Excellence</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="count-num" data-target="97">97</span>%</h3>
+        <p>Highest Academic Score</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="count-num" data-target="17">17</span>+ Stars</h3>
+        <p>Board &amp; School Toppers</p>
+      </div>
+      <div class="stat-item">
+        <h3>100% Free</h3>
+        <p>For Underprivileged Students</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Daily Curiosity Fact Generator Strip -->
+  <div class="curiosity-bar">
+    <div class="curiosity-inner">
+      <div class="curiosity-text">
+        <span class="curiosity-badge">💡 CURIOSITY SPARK</span>
+        <span id="curiosityFactText">Did you know? Hot water freezes faster than cold water under certain conditions—this is called the Mpemba Effect!</span>
+      </div>
+      <button type="button" class="fact-btn" onclick="nextCuriosityFact()">Next Mind-Blowing Fact ⚡</button>
+    </div>
+  </div>
+
+  <!-- Mentors Section -->
+  <section id="mentors">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Patrons &amp; Expert Mentors</h2>
+        <p>Learn directly from highly qualified educators with over a decade of proven teaching excellence</p>
+      </div>
+      <div class="mentors-grid">
+        <div class="mentor-card">
+          <div class="avatar-circle mentor-photo" onclick="pickSinglePhoto('sankarshan')" title="Click to add Mr. Sankarshan Tiwari's photo">
+            <canvas id="canvas-sankarshan" width="220" height="220"></canvas>
+            <div class="avatar-placeholder" id="init-sankarshan">
+              <span class="avatar-initials">ST</span>
+              <span class="avatar-add-hint">+ Add Photo</span>
+            </div>
+          </div>
+          <h3>MR. SANKARSHAN TIWARI</h3>
+          <p class="mentor-qual">[B.Ed., M.Sc. (Ind. Chemistry, 2nd Ranker) &amp; Alcohol Tech., National Sugar Institute (N.S.I.), (Govt. Of India), 2nd Topper]</p>
+          <div class="mentor-badge">Patron &amp; Mentor Of Chemistry &amp; Mathematics</div>
+          <div class="mentor-exp">Over A Decade Of Teaching Experience</div>
+          <a href="https://wa.me/919721198646?text=Hello%20Sankarshan%20Sir,%20I%20want%20to%20enquire%20about%20classes%20at%20Gyaneshwary%20Guidance%20Tuition%20Point." target="_blank" class="wa-pill">
+            💬 WhatsApp: 9721198646
+          </a>
+        </div>
+
+        <div class="mentor-card">
+          <div class="avatar-circle mentor-photo" onclick="pickSinglePhoto('vishal')" title="Click to add Er. Vishal Verma's photo">
+            <canvas id="canvas-vishal" width="220" height="220"></canvas>
+            <div class="avatar-placeholder" id="init-vishal">
+              <span class="avatar-initials">VV</span>
+              <span class="avatar-add-hint">+ Add Photo</span>
+            </div>
+          </div>
+          <h3>ER. VISHAL VERMA</h3>
+          <p class="mentor-qual">[B-Tech., (Electrical Engineering, G.K.V. Haridwar, Grade 'A' Govt. University, Recognized By U.G.C.)]</p>
+          <div class="mentor-badge">Mentor Of Physics &amp; Mathematics</div>
+          <div class="mentor-exp">Over A Decade Of Teaching Experience</div>
+          <a href="https://wa.me/918604912740?text=Hello%20Vishal%20Sir,%20I%20want%20to%20enquire%20about%20classes%20at%20Gyaneshwary%20Guidance%20Tuition%20Point." target="_blank" class="wa-pill">
+            💬 WhatsApp: 8604912740
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Flip Concept Vault (8 Cards) -->
+  <section id="concepts" class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Genius Concept &amp; Shortcut Vault</h2>
+        <p>Tap any card below to reveal smart shortcuts &amp; scientific secrets taught in class!</p>
+      </div>
+      <div class="flip-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">CHEMISTRY TRICK</span>
+              <h4>Why does cutting onions make you cry?</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Onions release <strong>syn-propanethial-S-oxide</strong> gas, which reacts with eye moisture to form mild sulphuric acid!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">PHYSICS SECRET</span>
+              <h4>Why is the sky blue during the day?</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p><strong>Rayleigh Scattering!</strong> Shorter blue wavelengths of sunlight scatter ~10x more in Earth's atmosphere than red light.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">MATHS SHORTCUT</span>
+              <h4>Fast Square of any number ending in 5 (e.g., 75²)</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Multiply the first digit by its next number &amp; put <strong>25</strong> at the end: 7 × 8 = 56 → <strong>5625</strong>!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">INDUSTRIAL TECH</span>
+              <h4>What makes National Sugar Institute (NSI) unique?</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Located in Kanpur, NSI (Govt. of India) is Asia's premier institute for Sugar &amp; Alcohol Technology research!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">TRIGONOMETRY HACK</span>
+              <h4>Easy Trick for sin 0°, 30°, 45°, 60°, 90°</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Write <strong>0, 1, 2, 3, 4</strong> → divide each by <strong>4</strong> → take square root! You get all 5 standard values in 5 seconds.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">ELECTRICITY LAW</span>
+              <h4>Why are household appliances connected in Parallel?</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>In <strong>Parallel</strong>, every appliance gets the full 220V supply and works independently even if one switch turns off!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">ORGANIC CHEMISTRY</span>
+              <h4>Why is Carbon able to form millions of compounds?</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Due to <strong>Catenation</strong> (self-linking property) and <strong>Tetravalency</strong> (4 covalent bonds)!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="sub-tag">SPEED MULTIPLY</span>
+              <h4>Multiply any 2-digit number by 11 (e.g., 43 × 11)</h4>
+              <small>Tap to Reveal Answer ↻</small>
+            </div>
+            <div class="flip-back">
+              <p>Put the sum of both digits in the middle: 4 (4+3) 3 → <strong>473</strong>!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Super-Loaded Interactive Student Lab (6 Tools!) -->
+  <section id="interactive">
+    <div class="container">
+      <div class="section-title">
+        <h2>Interactive Genius Lab (6 Student Tools)</h2>
+        <p>Play quizzes, race the speed-math clock, calculate equations, or plan your board target</p>
+      </div>
+
+      <div class="interactive-grid">
+        <!-- 1. Live Mini Quiz -->
+        <div class="tool-box">
+          <div>
+            <h3>🧠 Genius Brain Challenge</h3>
+            <p class="sub">Test your Science &amp; Maths concepts right now!</p>
+            <div id="quizArea">
+              <div class="quiz-q" id="quizQuestion">Q1 (Physics): What is the SI unit of electric resistance?</div>
+              <div class="quiz-options" id="quizOptions"></div>
+            </div>
+          </div>
+          <div class="quiz-footer">
+            <span id="quizScoreText">Score: 0 / 5</span>
+            <button type="button" class="next-q-btn" id="nextQuizBtn" onclick="nextQuestion()">Next Question ➔</button>
+          </div>
+        </div>
+
+        <!-- 2. 30-Second Speed Math Blitz Game -->
+        <div class="tool-box">
+          <div>
+            <h3>⚡ 30-Sec Speed Math Blitz</h3>
+            <p class="sub">Solve as many fast calculations as you can before time runs out!</p>
+            <div class="math-arena">
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:#fde68a; font-weight:700;">
+                <span>Time: <strong id="blitzTime">30</strong>s</span>
+                <span>Score: <strong id="blitzScore">0</strong></span>
+              </div>
+              <div class="math-problem" id="blitzProblem">12 × 8 = ?</div>
+              <input type="number" class="math-input" id="blitzAnswer" placeholder="Ans" disabled onkeyup="checkBlitzInput(event)" />
+            </div>
+          </div>
+          <div style="text-align:center; margin-top:12px;">
+            <button type="button" class="next-q-btn" id="blitzStartBtn" onclick="startMathBlitz()">🚀 Start 30-Sec Game</button>
+          </div>
+        </div>
+
+        <!-- 3. Board Score Booster Simulator -->
+        <div class="tool-box">
+          <div>
+            <h3>📈 Board Score Booster Predictor</h3>
+            <p class="sub">Drag the sliders below to see how revision &amp; concept clarity raise your percentage:</p>
+
+            <div class="slider-group">
+              <label><span>Current Exam Score:</span> <span id="currVal">65%</span></label>
+              <input type="range" id="currRange" min="40" max="90" value="65" oninput="updatePrediction()" onchange="updatePrediction()" />
+            </div>
+
+            <div class="slider-group">
+              <label><span>Weekly Doubt &amp; Evaluation Sessions:</span> <span id="testVal">3 Sessions</span></label>
+              <input type="range" id="testRange" min="1" max="7" value="3" oninput="updatePrediction()" onchange="updatePrediction()" />
+            </div>
+
+            <div class="slider-group">
+              <label><span>Daily Focused Self-Study:</span> <span id="studyVal">2.5 hrs</span></label>
+              <input type="range" id="studyRange" min="1" max="6" step="0.5" value="2.5" oninput="updatePrediction()" onchange="updatePrediction()" />
+            </div>
+          </div>
+
+          <div class="prediction-result">
+            <div style="font-size:0.83rem; color:#cbd5e1;">Estimated Target Board Score:</div>
+            <div class="big-score" id="predictedScore">77.3%</div>
+            <div style="font-size:0.8rem; color:#fde68a; margin-top:4px;" id="mentorAdvice">With 3 evaluation sessions/week &amp; 2.5 hrs daily study, you can boost your score by ~12.3%!</div>
+          </div>
+        </div>
+
+        <!-- 4. Self-Study Focus Timer -->
+        <div class="tool-box">
+          <div>
+            <h3>⏱️ Study &amp; Revision Focus Timer</h3>
+            <p class="sub">Set a focused timer while solving Maths or Science problems at home:</p>
+            <div class="timer-display" id="timerDisplay">30:00</div>
+            <div class="timer-presets">
+              <button type="button" class="preset-btn" onclick="setTimerMinutes(15, this)">15 Min Sprint</button>
+              <button type="button" class="preset-btn active-preset" onclick="setTimerMinutes(30, this)">30 Min Focus</button>
+              <button type="button" class="preset-btn" onclick="setTimerMinutes(45, this)">45 Min Deep Study</button>
+            </div>
+          </div>
+          <div class="timer-controls">
+            <button type="button" class="next-q-btn" onclick="startTimer()">▶ Start</button>
+            <button type="button" class="preset-btn" onclick="pauseTimer()">⏸ Pause</button>
+            <button type="button" class="preset-btn" onclick="resetTimer()">↻ Reset</button>
+          </div>
+        </div>
+
+        <!-- 5. Pocket Scientific Calculator -->
+        <div class="tool-box">
+          <div>
+            <h3>🧮 Quick Scientific Calculator</h3>
+            <p class="sub">Handy calculator for Physics numericals &amp; Maths homework:</p>
+            <input type="text" class="calc-screen" id="calcDisplay" readonly value="0" />
+            <div class="calc-keys">
+              <button type="button" onclick="calcClear()">C</button>
+              <button type="button" onclick="calcFunc('sqrt')">√</button>
+              <button type="button" onclick="calcFunc('sq')">x²</button>
+              <button type="button" onclick="calcAppend('/')">÷</button>
+
+              <button type="button" onclick="calcAppend('7')">7</button>
+              <button type="button" onclick="calcAppend('8')">8</button>
+              <button type="button" onclick="calcAppend('9')">9</button>
+              <button type="button" onclick="calcAppend('*')">×</button>
+
+              <button type="button" onclick="calcAppend('4')">4</button>
+              <button type="button" onclick="calcAppend('5')">5</button>
+              <button type="button" onclick="calcAppend('6')">6</button>
+              <button type="button" onclick="calcAppend('-')">−</button>
+
+              <button type="button" onclick="calcAppend('1')">1</button>
+              <button type="button" onclick="calcAppend('2')">2</button>
+              <button type="button" onclick="calcAppend('3')">3</button>
+              <button type="button" onclick="calcAppend('+')">+</button>
+
+              <button type="button" onclick="calcFunc('sin')">sin</button>
+              <button type="button" onclick="calcAppend('0')">0</button>
+              <button type="button" onclick="calcAppend('.')">.</button>
+              <button type="button" class="eq-btn" onclick="calcEval()">=</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Personal Study Checklist -->
+        <div class="tool-box">
+          <div>
+            <h3>✅ Today's Study Goal Tracker</h3>
+            <p class="sub">Add your daily homework or revision targets and check them off:</p>
+            <div class="todo-input-row">
+              <input type="text" id="todoInput" placeholder="e.g., Revise Chapter 4 Physics..." onkeyup="if(event.key==='Enter') addTodo()" />
+              <button type="button" class="next-q-btn" onclick="addTodo()">+ Add</button>
+            </div>
+            <ul class="todo-list" id="todoList"></ul>
+          </div>
+          <div style="font-size:0.78rem; color:#94a3b8; margin-top:8px;">
+            Tap a task to mark complete • Saved automatically in your browser
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Salient Features & Courses -->
+  <section id="features" class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Salient Features &amp; Academic Programs</h2>
+        <p>Structured curriculum, conceptual clarity, and inclusive education for every deserving learner</p>
+      </div>
+      <div class="features-layout">
+        <div class="feature-box">
+          <h3>🌟 Salient Features</h3>
+          <ul class="feature-list">
+            <li><span class="check-icon">✔</span> <strong>Free Tuition For Underprivileged / Deprived Students.</strong></li>
+            <li><span class="check-icon">✔</span> Qualified And Experienced Teachers.</li>
+            <li><span class="check-icon">✔</span> Deep Concept Clarity With Practical Approach.</li>
+            <li><span class="check-icon">✔</span> Guaranteed Success With Excellent Guidance.</li>
+            <li><span class="check-icon">✔</span> Completion Of Syllabus Timely And Regular Performance Evaluation.</li>
+          </ul>
+        </div>
+
+        <div class="feature-box">
+          <h3>🎯 Courses &amp; Entrance Guidance</h3>
+          <ul class="feature-list">
+            <li><span class="check-icon">✔</span> <strong>Foundation (Classes 6 to 8):</strong> Complete school syllabus coverage across CBSE, ICSE &amp; UP Board.</li>
+            <li><span class="check-icon">✔</span> <strong>Secondary (Classes 9 &amp; 10):</strong> Board-focused Mathematics, Science &amp; core subjects.</li>
+            <li><span class="check-icon">✔</span> <strong>Senior Secondary (Classes 11 &amp; 12):</strong> Physics, Chemistry &amp; Mathematics (PCM / PCB).</li>
+            <li><span class="check-icon">✔</span> <strong>Special Entrance Guidance:</strong> Common University Entrance Test <strong>(C.U.E.T. - U.G.)</strong> &amp; Entrance Exams of <strong>National Sugar Institute (Govt. Of India), Kanpur</strong>.</li>
+          </ul>
+          <div class="highlight-banner">
+            📍 <strong>Center Location:</strong> Rambagh, Near Sisamau Market, Kanpur Nagar (U.P.)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outstanding Performers / Toppers -->
+  <section id="results" class="results-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Outstanding Performers</h2>
+        <p>Consistent excellence in Academic &amp; All Board Exams (CBSE, ISC &amp; UP Board)</p>
+      </div>
+
+      <!-- Photo Upload Options Bar (1-Click Poster Auto-Crop + Individual Click) -->
+      <div class="photo-control-bar">
+        <span>📸 <strong>Add Photos:</strong> Select the full poster once to auto-crop all 19 photos OR tap any individual circle to upload a photo:</span>
+        <button type="button" class="poster-btn" onclick="document.getElementById('posterInput').click()">📂 Load Full Poster (Auto-Crop)</button>
+      </div>
+
+      <!-- Board Filter Tabs -->
+      <div class="filter-tabs" id="boardFilterTabs">
+        <button type="button" class="filter-btn active" onclick="filterToppers('ALL', this)">All Performers (17)</button>
+        <button type="button" class="filter-btn" onclick="filterToppers('CBSE BOARD', this)">CBSE Board</button>
+        <button type="button" class="filter-btn" onclick="filterToppers('UP BOARD', this)">UP Board</button>
+        <button type="button" class="filter-btn" onclick="filterToppers('ISC BOARD', this)">ISC Board</button>
+      </div>
+
+      <div class="toppers-grid" id="toppersContainer"></div>
+    </div>
+  </section>
+
+  <!-- Student FAQ Section -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers for students and parents</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>1. How does the Free Tuition initiative work for underprivileged students?</summary>
+          <p>Gyaneshwary Guidance Tuition Point provides free quality education and mentorship to needy and deserving students who cannot afford coaching fees. Parents or students can visit the Rambagh center directly.</p>
+        </details>
+        <details>
+          <summary>2. Which boards and classes are taught at the institute?</summary>
+          <p>We teach students from Class 6th to 12th across CBSE, ICSE, ISC, and UP Board with individual focus on concept clarity and timely syllabus completion.</p>
+        </details>
+        <details>
+          <summary>3. Are demo classes available before taking admission?</summary>
+          <p>Yes, students can attend free demo classes to experience our teaching methodology before enrolling.</p>
+        </details>
+        <details>
+          <summary>4. Which entrance exams are covered after Class 12th?</summary>
+          <p>We provide specialized guidance for C.U.E.T. (U.G.) for central university admissions and entrance exams of the National Sugar Institute (N.S.I., Govt. of India), Kanpur.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct WhatsApp Admission / Enquiry Form -->
+  <section id="enquiry" class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Admission &amp; Free Demo Enquiry</h2>
+        <p>Fill in the details below to connect directly with our mentors on WhatsApp</p>
+      </div>
+      <div class="enquiry-wrapper">
+        <form id="admissionForm" onsubmit="sendWhatsAppEnquiry(event)">
+          <div class="form-group">
+            <label>Student Name *</label>
+            <input type="text" id="studentName" placeholder="Enter student's full name" required />
+          </div>
+          <div class="form-group">
+            <label>Class / Course *</label>
+            <select id="studentClass" required>
+              <option value="">-- Select Class / Course --</option>
+              <option value="Class 6th to 8th">Class 6th to 8th</option>
+              <option value="Class 9th">Class 9th</option>
+              <option value="Class 10th (Board)">Class 10th (Board)</option>
+              <option value="Class 11th (PCM / PCB)">Class 11th (PCM / PCB)</option>
+              <option value="Class 12th (PCM / PCB)">Class 12th (PCM / PCB)</option>
+              <option value="C.U.E.T. (U.G.) Guidance">C.U.E.T. (U.G.) Guidance</option>
+              <option value="National Sugar Institute (N.S.I.) Entrance">National Sugar Institute (N.S.I.) Entrance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Board (CBSE / ICSE / ISC / UP Board)</label>
+            <select id="studentBoard">
+              <option value="CBSE Board">CBSE Board</option>
+              <option value="ICSE / ISC Board">ICSE / ISC Board</option>
+              <option value="UP Board">UP Board</option>
+              <option value="Other / Entrance">Other / Entrance Exam</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Send Enquiry To Mentor *</label>
+            <select id="mentorSelect">
+              <option value="919721198646">Mr. Sankarshan Tiwari (Chemistry &amp; Maths) - 9721198646</option>
+              <option value="918604912740">Er. Vishal Verma (Physics &amp; Maths) - 8604912740</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Send Enquiry on WhatsApp ➔</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Gyaneshwary Guidance Tuition Point</h3>
+        <p><em>"A Curiosity To Create Genius"</em></p>
+        <p>Quality education for Classes 6 to 12 (CBSE, ICSE, ISC &amp; UP Board) and special guidance for C.U.E.T. (U.G.) &amp; N.S.I. Kanpur Entrance Exams.</p>
+      </div>
+      <div>
+        <h3>Institute Address</h3>
+        <p>📍 Rambagh, Near Sisamau Market,</p>
+        <p>Kanpur Nagar (U.P.)</p>
+        <p style="margin-top:8px; color:#fde68a;">✨ Free Tuition Available For Underprivileged / Deprived Students.</p>
+      </div>
+      <div>
+        <h3>Direct Contact (WhatsApp)</h3>
+        <p>📞 <strong>Mr. Sankarshan Tiwari:</strong> 9721198646</p>
+        <p>📞 <strong>Er. Vishal Verma:</strong> 8604912740</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <div>© 2026 Gyaneshwary Guidance Tuition Point, Kanpur. All Rights Reserved.</div>
+      <div class="credit-line">Website Designed &amp; Developed by Tejas Shukla</div>
+    </div>
+  </footer>
+
+  <!-- Floating Soft Background Music Toggle -->
+  <button type="button" id="bgMusicBtn" class="music-float" onclick="toggleCalmMusic()">
+    🎵 Soft Study Music
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919721198646?text=Hello%20Sir,%20I%20visited%20Gyaneshwary%20Guidance%20Tuition%20Point%20website%20and%20want%20to%20know%20about%20admissions." target="_blank" class="contact-float">
+    💬 Chat on WhatsApp
+  </a>
+
+  <script>
+    /* 1. Live Exam Countdown Ticker */
+    function updateExamCountdown() {
+      var target = new Date("2027-02-15T09:00:00").getTime();
+      var now = new Date().getTime();
+      var diff = target - now;
+      var el = document.getElementById("boardCountdown");
+      if (!el) return;
+      if (diff <= 0) {
+        el.textContent = "Exam Season Active!";
+        return;
+      }
+      var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      var hrs = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      var secs = Math.floor((diff % (1000 * 60)) / 1000);
+      el.textContent = days + "d " + hrs + "h " + mins + "m " + secs + "s";
+    }
+    updateExamCountdown();
+    setInterval(updateExamCountdown, 1000);
+
+    /* 2. Hero Interactive Canvas Star/Formula Particles */
+    (function initParticles() {
+      var canvas = document.getElementById("heroParticles");
+      if (!canvas) return;
+      var ctx = canvas.getContext("2d");
+      var dots = [];
+      function resize() {
+        canvas.width = canvas.offsetWidth;
+        canvas.height = canvas.offsetHeight;
+      }
+      resize();
+      window.addEventListener("resize", resize);
+      for (var i = 0; i < 38; i++) {
+        dots.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 2.2 + 0.8,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "rgba(250, 204, 21, 0.45)";
+        for (var i = 0; i < dots.length; i++) {
+          var d = dots[i];
+          d.x += d.vx;
+          d.y += d.vy;
+          if (d.x < 0 || d.x > canvas.width) d.vx *= -1;
+          if (d.y < 0 || d.y > canvas.height) d.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        requestAnimationFrame(animate);
+      }
+      animate();
+    })();
+
+    /* 3. Typing Effect for Tagline */
+    var taglineText = "(A Curiosity To Create Genius)";
+    var charIndex = 0;
+    function typeTagline() {
+      var el = document.getElementById("typingTagline");
+      if (el && charIndex <= taglineText.length) {
+        el.textContent = taglineText.slice(0, charIndex);
+        charIndex++;
+        setTimeout(typeTagline, 60);
+      }
+    }
+    typeTagline();
+
+    /* 4. Curiosity Spark Fact Generator */
+    var curiosityFacts = [
+      "Did you know? Hot water freezes faster than cold water under certain conditions—this is called the Mpemba Effect!",
+      "Maths Wonder: 111,111,111 × 111,111,111 = 12,345,678,987,654,321!",
+      "Physics Fact: Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.",
+      "Chemistry Fact: Gallium is a metal that melts right in the palm of your hand (at 29.76°C)!",
+      "Space Fact: One day on Venus is longer than one full year on Venus!",
+      "Biology & Chemistry: Human DNA is ~99.9% identical from person to person—your curiosity makes the 0.1% extraordinary!"
+    ];
+    var factIdx = 0;
+    function nextCuriosityFact() {
+      factIdx = (factIdx + 1) % curiosityFacts.length;
+      document.getElementById("curiosityFactText").textContent = curiosityFacts[factIdx];
+    }
+
+    /* 5. Toppers & Mentors Photo System (Auto-Crop Poster + Individual Click Upload) */
+    var mentorCrops = [
+      { id: "sankarshan", x: 0.045, y: 0.215, w: 0.145, h: 0.11 },
+      { id: "vishal", x: 0.545, y: 0.215, w: 0.145, h: 0.11 }
+    ];
+
+    var toppersData = [
+      { id: "silmi", name: "Silmi Yasmeen Shaikh", score: "97%", meta: "Class 7th", board: "CBSE BOARD", initials: "SY", x: 0.032, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "urvashi", name: "Urvashi Sharma", score: "92%", meta: "Class 12th", board: "ISC BOARD", initials: "US", x: 0.175, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "tejasv", name: "Tejasv Singh Rathore", score: "95%", meta: "Class 10th", board: "CBSE BOARD", initials: "TR", x: 0.315, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "suryansh", name: "Suryansh Misra", score: "92%", meta: "Class 12th", board: "CBSE BOARD", initials: "SM", x: 0.456, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "maaz", name: "Mohd. Maaz", score: "91%", meta: "Class 12th", board: "CBSE BOARD", initials: "MM", x: 0.598, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "shaurya", name: "Shaurya Nigam", score: "90%", meta: "Class 12th (PCM)", board: "CBSE BOARD", initials: "SN", x: 0.738, y: 0.612, w: 0.112, h: 0.084 },
+      { id: "rishita", name: "Rishita Yadav", score: "90%", meta: "Class 12th (PCM)", board: "UP BOARD", initials: "RY", x: 0.870, y: 0.612, w: 0.112, h: 0.084 },
+
+      { id: "vaishnavi", name: "Vaishnavi Pathak", score: "89%", meta: "Class 12th (PCB)", board: "UP BOARD", initials: "VP", x: 0.032, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "akshita", name: "Akshita Parihar", score: "83%", meta: "Class 10th (PCMB)", board: "CBSE BOARD", initials: "AP", x: 0.178, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "parth", name: "Parth Bajpai", score: "84%", meta: "Class 10th (PCMB)", board: "UP BOARD", initials: "PB", x: 0.320, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "prachi", name: "Prachi Vaishya", score: "80%", meta: "Class 12th (PCM)", board: "UP BOARD", initials: "PV", x: 0.456, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "manas", name: "Manas Dwiwedi", score: "80%", meta: "Class 12th", board: "UP BOARD", initials: "MD", x: 0.598, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "vedant", name: "Vedant Pandey", score: "80%", meta: "Class 12th", board: "CBSE BOARD", initials: "VP", x: 0.735, y: 0.738, w: 0.112, h: 0.084 },
+      { id: "krishna", name: "Krishna Dixit", score: "80%", meta: "Class 12th", board: "UP BOARD", initials: "KD", x: 0.870, y: 0.738, w: 0.112, h: 0.084 },
+
+      { id: "ayush", name: "Ayush Tripathi", score: "Rank 9", meta: "Class 7th (School Rank 9th)", board: "UP BOARD", initials: "AT", x: 0.032, y: 0.863, w: 0.112, h: 0.084 },
+      { id: "devang", name: "Devang Pandia", score: "Topper", meta: "Class 7th (Performer All Sub.)", board: "CBSE BOARD", initials: "DP", x: 0.178, y: 0.863, w: 0.112, h: 0.084 },
+      { id: "kaira", name: "Kaira Nigam", score: "Topper", meta: "Class 7th (Performer All Sub.)", board: "CBSE BOARD", initials: "KN", x: 0.320, y: 0.863, w: 0.112, h: 0.084 }
+    ];
+
+    var loadedPosterImg = null;
+    var customPhotos = {};
+    var activeSingleId = null;
+
+    function drawImageCover(ctx, img, sx, sy, sw, sh, cw, ch) {
+      ctx.clearRect(0, 0, cw, ch);
+      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, cw, ch);
+    }
+
+    function refreshAllAvatars() {
+      mentorCrops.forEach(function (m) {
+        var c = document.getElementById("canvas-" + m.id);
+        var init = document.getElementById("init-" + m.id);
+        if (!c) return;
+        if (customPhotos[m.id]) {
+          var pImg = customPhotos[m.id];
+          var side = Math.min(pImg.naturalWidth, pImg.naturalHeight);
+          var ox = (pImg.naturalWidth - side) / 2;
+          var oy = (pImg.naturalHeight - side) / 2;
+          drawImageCover(c.getContext("2d"), pImg, ox, oy, side, side, c.width, c.height);
+          c.style.display = "block";
+          if (init) init.style.display = "none";
+        } else if (loadedPosterImg) {
+          var W = loadedPosterImg.naturalWidth;
+          var H = loadedPosterImg.naturalHeight;
+          drawImageCover(c.getContext("2d"), loadedPosterImg, m.x * W, m.y * H, m.w * W, m.h * H, c.width, c.height);
+          c.style.display = "block";
+          if (init) init.style.display = "none";
+        }
+      });
+
+      toppersData.forEach(function (s) {
+        var c = document.getElementById("canvas-" + s.id);
+        var init = document.getElementById("init-" + s.id);
+        if (!c) return;
+        if (customPhotos[s.id]) {
+          var pImg = customPhotos[s.id];
+          var side = Math.min(pImg.naturalWidth, pImg.naturalHeight);
+          var ox = (pImg.naturalWidth - side) / 2;
+          var oy = (pImg.naturalHeight - side) / 2;
+          drawImageCover(c.getContext("2d"), pImg, ox, oy, side, side, c.width, c.height);
+          c.style.display = "block";
+          if (init) init.style.display = "none";
+        } else if (loadedPosterImg) {
+          var W = loadedPosterImg.naturalWidth;
+          var H = loadedPosterImg.naturalHeight;
+          drawImageCover(c.getContext("2d"), loadedPosterImg, s.x * W, s.y * H, s.w * W, s.h * H, c.width, c.height);
+          c.style.display = "block";
+          if (init) init.style.display = "none";
+        }
+      });
+    }
+
+    function handlePosterFile(inputEl) {
+      if (inputEl.files && inputEl.files[0]) {
+        var reader = new FileReader();
+        reader.onload = function (e) {
+          var img = new Image();
+          img.onload = function () {
+            loadedPosterImg = img;
+            refreshAllAvatars();
+          };
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(inputEl.files[0]);
+      }
+      inputEl.value = "";
+    }
+
+    function pickSinglePhoto(personId) {
+      activeSingleId = personId;
+      document.getElementById("singlePhotoInput").click();
+    }
+
+    function handleSinglePhotoFile(inputEl) {
+      if (inputEl.files && inputEl.files[0] && activeSingleId) {
+        var reader = new FileReader();
+        reader.onload = function (e) {
+          var img = new Image();
+          img.onload = function () {
+            customPhotos[activeSingleId] = img;
+            refreshAllAvatars();
+          };
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(inputEl.files[0]);
+      }
+      inputEl.value = "";
+    }
+
+    var autoPoster = new Image();
+    autoPoster.onload = function () {
+      loadedPosterImg = autoPoster;
+      refreshAllAvatars();
+    };
+    autoPoster.src = "poster.jpg";
+
+    function renderToppers(filterBoard) {
+      var container = document.getElementById("toppersContainer");
+      container.innerHTML = "";
+
+      var list = filterBoard === "ALL"
+        ? toppersData
+        : toppersData.filter(function (s) { return s.board === filterBoard; });
+
+      list.forEach(function (student) {
+        var card = document.createElement("div");
+        card.className = "topper-card";
+        card.innerHTML =
+          '<div class="topper-avatar-wrap">' +
+            '<div class="avatar-circle topper-photo" onclick="pickSinglePhoto(\'' + student.id + '\')" title="Click to add ' + student.name + '\'s photo">' +
+              '<canvas id="canvas-' + student.id + '" width="180" height="180"></canvas>' +
+              '<div class="avatar-placeholder" id="init-' + student.id + '">' +
+                '<span class="avatar-initials">' + student.initials + '</span>' +
+                '<span class="avatar-add-hint">+ Photo</span>' +
+              '</div>' +
+            '</div>' +
+            '<span class="score-pill">' + student.score + '</span>' +
+          '</div>' +
+          '<h4>' + student.name + '</h4>' +
+          '<div class="topper-meta">' + student.meta + '</div>' +
+          '<div class="topper-board">' + student.board + '</div>';
+        container.appendChild(card);
+      });
+
+      var nextCard = document.createElement("a");
+      nextCard.href = "#enquiry";
+      nextCard.className = "topper-card next-card";
+      nextCard.innerHTML =
+        '<div class="next-circle">?</div>' +
+        '<h4>You Can Be Next.....</h4>' +
+        '<div class="topper-meta" style="color:#fff;">Join Our Next Batch ➔</div>';
+      container.appendChild(nextCard);
+
+      refreshAllAvatars();
+    }
+
+    function filterToppers(board, btnEl) {
+      var btns = document.querySelectorAll("#boardFilterTabs .filter-btn");
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.remove("active");
+      }
+      if (btnEl) btnEl.classList.add("active");
+      renderToppers(board);
+    }
+
+    renderToppers("ALL");
+
+    /* 6. Interactive Brain Quiz Logic */
+    var quizQuestions = [
+      {
+        q: "Q1 (Physics): What is the SI unit of electric resistance?",
+        opts: ["Volt", "Ampere", "Ohm", "Watt"],
+        ans: 2
+      },
+      {
+        q: "Q2 (Chemistry): Which acid is naturally present in a lemon?",
+        opts: ["Acetic Acid", "Citric Acid", "Tartaric Acid", "Lactic Acid"],
+        ans: 1
+      },
+      {
+        q: "Q3 (Maths): If 3x - 7 = 14, what is the value of x?",
+        opts: ["5", "6", "7", "8"],
+        ans: 2
+      },
+      {
+        q: "Q4 (Science): Which acid is known as the 'King of Chemicals' in industry?",
+        opts: ["Nitric Acid", "Hydrochloric Acid", "Sulphuric Acid", "Carbonic Acid"],
+        ans: 2
+      },
+      {
+        q: "Q5 (Maths): What is the sum of all interior angles of a triangle?",
+        opts: ["90°", "180°", "270°", "360°"],
+        ans: 1
+      }
+    ];
+
+    var currentQ = 0;
+    var quizScore = 0;
+    var answered = false;
+
+    function loadQuiz() {
+      answered = false;
+      var item = quizQuestions[currentQ];
+      document.getElementById("quizQuestion").textContent = item.q;
+      var optBox = document.getElementById("quizOptions");
+      optBox.innerHTML = "";
+
+      item.opts.forEach(function (optText, idx) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quiz-opt";
+        btn.textContent = optText;
+        btn.onclick = function () {
+          if (answered) return;
+          answered = true;
+          var correctIdx = quizQuestions[currentQ].ans;
+          var allBtns = optBox.querySelectorAll(".quiz-opt");
+          if (idx === correctIdx) {
+            btn.classList.add("correct");
+            quizScore++;
+          } else {
+            btn.classList.add("wrong");
+            allBtns[correctIdx].classList.add("correct");
+          }
+          document.getElementById("quizScoreText").textContent =
+            "Score: " + quizScore + " / " + quizQuestions.length;
+        };
+        optBox.appendChild(btn);
+      });
+
+      document.getElementById("quizScoreText").textContent =
+        "Score: " + quizScore + " / " + quizQuestions.length;
+      document.getElementById("nextQuizBtn").textContent =
+        currentQ === quizQuestions.length - 1 ? "Restart Quiz ↻" : "Next Question ➔";
+    }
+
+    function nextQuestion() {
+      if (currentQ < quizQuestions.length - 1) {
+        currentQ++;
+      } else {
+        currentQ = 0;
+        quizScore = 0;
+      }
+      loadQuiz();
+    }
+
+    loadQuiz();
+
+    /* 7. 30-Second Speed Math Blitz Game */
+    var blitzTimer = null;
+    var blitzTimeLeft = 30;
+    var blitzPoints = 0;
+    var blitzCurrentAns = 96;
+
+    function generateBlitzProblem() {
+      var a = Math.floor(Math.random() * 14) + 6;
+      var b = Math.floor(Math.random() * 12) + 4;
+      var op = Math.random() > 0.4 ? "×" : "+";
+      blitzCurrentAns = op === "×" ? (a * b) : (a + b + 15);
+      document.getElementById("blitzProblem").textContent =
+        op === "×" ? (a + " × " + b + " = ?") : (a + " + " + (b + 15) + " = ?");
+    }
+
+    function startMathBlitz() {
+      if (blitzTimer) clearInterval(blitzTimer);
+      blitzTimeLeft = 30;
+      blitzPoints = 0;
+      document.getElementById("blitzTime").textContent = blitzTimeLeft;
+      document.getElementById("blitzScore").textContent = blitzPoints;
+      var inp = document.getElementById("blitzAnswer");
+      inp.disabled = false;
+      inp.value = "";
+      inp.focus();
+      document.getElementById("blitzStartBtn").textContent = "Restart Game ↻";
+      generateBlitzProblem();
+
+      blitzTimer = setInterval(function () {
+        blitzTimeLeft--;
+        document.getElementById("blitzTime").textContent = blitzTimeLeft;
+        if (blitzTimeLeft <= 0) {
+          clearInterval(blitzTimer);
+          blitzTimer = null;
+          inp.disabled = true;
+          document.getElementById("blitzProblem").textContent = "Time Up! Final: " + blitzPoints;
+        }
+      }, 1000);
+    }
+
+    function checkBlitzInput() {
+      var inp = document.getElementById("blitzAnswer");
+      if (parseInt(inp.value, 10) === blitzCurrentAns) {
+        blitzPoints++;
+        document.getElementById("blitzScore").textContent = blitzPoints;
+        inp.value = "";
+        generateBlitzProblem();
+      }
+    }
+
+    /* 8. Board Score Booster Calculator */
+    function updatePrediction() {
+      var curr = parseFloat(document.getElementById("currRange").value);
+      var sessions = parseFloat(document.getElementById("testRange").value);
+      var study = parseFloat(document.getElementById("studyRange").value);
+
+      document.getElementById("currVal").textContent = curr + "%";
+      document.getElementById("testVal").textContent = sessions + (sessions === 1 ? " Session" : " Sessions");
+      document.getElementById("studyVal").textContent = study + " hrs";
+
+      var boost = (sessions * 2.1) + (study * 2.4);
+      var predicted = Math.min(98.5, (curr + boost)).toFixed(1);
+      var gain = (predicted - curr).toFixed(1);
+
+      document.getElementById("predictedScore").textContent = predicted + "%";
+      document.getElementById("mentorAdvice").textContent =
+        "With " + sessions + " evaluation sessions/week & " + study + " hrs daily study, you can boost your score by ~" + gain + "%!";
+    }
+    updatePrediction();
+
+    /* 9. Study Focus Timer */
+    var defaultSeconds = 30 * 60;
+    var remainingSeconds = defaultSeconds;
+    var timerInterval = null;
+
+    function updateTimerUI() {
+      var mins = Math.floor(remainingSeconds / 60);
+      var secs = remainingSeconds % 60;
+      var mStr = mins < 10 ? "0" + mins : "" + mins;
+      var sStr = secs < 10 ? "0" + secs : "" + secs;
+      document.getElementById("timerDisplay").textContent = mStr + ":" + sStr;
+    }
+
+    function pauseTimer() {
+      if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function setTimerMinutes(mins, btnEl) {
+      var btns = document.querySelectorAll(".timer-presets .preset-btn");
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.remove("active-preset");
+      }
+      if (btnEl) btnEl.classList.add("active-preset");
+      pauseTimer();
+      defaultSeconds = mins * 60;
+      remainingSeconds = defaultSeconds;
+      updateTimerUI();
+    }
+
+    function startTimer() {
+      if (timerInterval !== null) return;
+      timerInterval = setInterval(function () {
+        if (remainingSeconds > 0) {
+          remainingSeconds--;
+          updateTimerUI();
+        } else {
+          pauseTimer();
+          document.getElementById("timerDisplay").textContent = "DONE!";
+        }
+      }, 1000);
+    }
+
+    function resetTimer() {
+      pauseTimer();
+      remainingSeconds = defaultSeconds;
+      updateTimerUI();
+    }
+    updateTimerUI();
+
+    /* 10. Pocket Scientific Calculator */
+    var calcExp = "";
+    function calcAppend(val) {
+      calcExp += val;
+      document.getElementById("calcDisplay").value = calcExp;
+    }
+    function calcClear() {
+      calcExp = "";
+      document.getElementById("calcDisplay").value = "0";
+    }
+    function calcFunc(fn) {
+      try {
+        var num = parseFloat(eval(calcExp || document.getElementById("calcDisplay").value));
+        var res = 0;
+        if (fn === "sqrt") res = Math.sqrt(num);
+        if (fn === "sq") res = num * num;
+        if (fn === "sin") res = Math.sin(num * Math.PI / 180);
+        calcExp = String(Number(res.toFixed(6)));
+        document.getElementById("calcDisplay").value = calcExp;
+      } catch (e) {
+        document.getElementById("calcDisplay").value = "Error";
+        calcExp = "";
+      }
+    }
+    function calcEval() {
+      try {
+        var res = eval(calcExp);
+        calcExp = String(Number(res.toFixed(6)));
+        document.getElementById("calcDisplay").value = calcExp;
+      } catch (e) {
+        document.getElementById("calcDisplay").value = "Error";
+        calcExp = "";
+      }
+    }
+
+    /* 11. Personal Study Goal Tracker (Saved in LocalStorage) */
+    var todos = [];
+    try {
+      todos = JSON.parse(localStorage.getItem("gg_study_todos")) || [
+        { text: "Revise Chemistry Formulas (20 mins)", done: false },
+        { text: "Solve 15 Maths NCERT Questions", done: false }
+      ];
+    } catch (e) {
+      todos = [{ text: "Solve 15 Maths NCERT Questions", done: false }];
+    }
+
+    function renderTodos() {
+      var list = document.getElementById("todoList");
+      list.innerHTML = "";
+      todos.forEach(function (t, i) {
+        var li = document.createElement("li");
+        if (t.done) li.className = "done";
+        li.innerHTML =
+          '<span onclick="toggleTodo(' + i + ')">' + (t.done ? "☑ " : "☐ ") + t.text + '</span>' +
+          '<button type="button" style="background:none;border:none;color:#f87171;font-weight:bold;cursor:pointer;" onclick="deleteTodo(' + i + ')">✕</button>';
+        list.appendChild(li);
+      });
+      try { localStorage.setItem("gg_study_todos", JSON.stringify(todos)); } catch (e) {}
+    }
+
+    function addTodo() {
+      var inp = document.getElementById("todoInput");
+      var val = inp.value.trim();
+      if (!val) return;
+      todos.push({ text: val, done: false });
+      inp.value = "";
+      renderTodos();
+    }
+
+    function toggleTodo(idx) {
+      todos[idx].done = !todos[idx].done;
+      renderTodos();
+    }
+
+    function deleteTodo(idx) {
+      todos.splice(idx, 1);
+      renderTodos();
+    }
+    renderTodos();
+
+    /* 12. Ultra-Soft Ambient Study Piano (No External MP3 Needed) */
+    var audioCtx = null;
+    var isMusicPlaying = false;
+    var musicLoop = null;
+
+    function toggleCalmMusic() {
+      var btn = document.getElementById("bgMusicBtn");
+      if (isMusicPlaying) {
+        clearInterval(musicLoop);
+        isMusicPlaying = false;
+        btn.textContent = "🎵 Soft Study Music";
+        return;
+      }
+      var AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) audioCtx = new AudioContextClass();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+
+      isMusicPlaying = true;
+      btn.textContent = "🔇 Mute Music";
+
+      var notes = [261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 293.66, 392.00];
+      var step = 0;
+
+      function playGentleNote() {
+        if (!isMusicPlaying) return;
+        var osc = audioCtx.createOscillator();
+        var gain = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = notes[step % notes.length];
+
+        gain.gain.setValueAtTime(0.0005, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.035, audioCtx.currentTime + 0.6);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 2.6);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 2.7);
+        step++;
+      }
+
+      playGentleNote();
+      musicLoop = setInterval(playGentleNote, 1900);
+    }
+
+    /* 13. WhatsApp Enquiry Form */
+    function sendWhatsAppEnquiry(event) {
+      event.preventDefault();
+      var name = document.getElementById("studentName").value.trim();
+      var sClass = document.getElementById("studentClass").value;
+      var board = document.getElementById("studentBoard").value;
+      var mentorPhone = document.getElementById("mentorSelect").value;
+
+      var text =
+        "*New Admission / Demo Enquiry - Gyaneshwary Guidance Tuition Point*%0A" +
+        "👤 *Student Name:* " + name + "%0A" +
+        "📚 *Class / Course:* " + sClass + "%0A" +
+        "🏫 *Board:* " + board;
+
+      window.open("https://wa.me/" + mentorPhone + "?text=" + text, "_blank");
+    }
+  </script>
+
+</body>
+</html>
